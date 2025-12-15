@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ### 📄 File: `README.md`
 
 ````markdown
@@ -86,3 +87,6 @@ forge script script/Deploy.s.sol \
 Proyek ini dilisensikan di bawah **MIT License**.
 
 ```
+=======
+# hq-mantle
+>>>>>>> 12f9dfabc503616477edcd836d06d20af5e2879d
